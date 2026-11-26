@@ -4,10 +4,10 @@
 
 ## 在线预览
 
-部署后访问：
+部署地址：
 
 ```
-https://<你的 GitHub 用户名>.github.io/christmas-tree-v17.6/
+https://ricardo0416.github.io/christmas-tree-v17.6/
 ```
 
 ## 本地运行
